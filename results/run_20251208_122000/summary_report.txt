@@ -1,0 +1,34 @@
+
+============================================================
+TRAINING SUMMARY REPORT
+============================================================
+
+Training Configuration:
+- Episodes: 200
+- Students: 30
+- Topics: 10
+- Contents: 20
+
+Training Duration: 0h 0m
+
+Best Performance:
+- Best Episode: 3
+- Best Reward: 3.085
+
+Final Performance (Last 100 episodes):
+- Average Reward: 0.341
+- Average Student Performance: 0.200
+
+Learning Progress:
+- Initial Reward (First 10 eps): 1.460
+- Final Reward (Last 10 eps): 0.274
+- Improvement: -1.185
+
+Files Saved:
+- Best Model: checkpoints/best_model_*
+- Final Checkpoint: checkpoints/checkpoint_ep200_*
+- Training Curves: results/run_20251208_122000/plots/
+- Complete Results: results/run_20251208_122000/complete_results.json
+
+============================================================
+        

@@ -1,0 +1,29 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Model files (too large)
+*.pt
+*.pth
+
+# Raw generated artifacts (too large)
+checkpoints/
+results/**/training_log.json
+results/**/complete_results.json
+results/**/final_results.json
+
+# KEEP plots and images
+# (Do NOT ignore png/jpeg/etc.)
+
+# Training run folders
+runs/
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db

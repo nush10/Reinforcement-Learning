@@ -1,0 +1,42 @@
+{
+  "Random Baseline": {
+    "test": "Wilcoxon",
+    "statistic": 485.0,
+    "p_value": 0.14333259515310637,
+    "significant": false,
+    "cohen_d": 0.3419310051276288,
+    "ci_lower": -0.05691090812405494,
+    "ci_upper": 0.5161587326405743,
+    "better": true
+  },
+  "Fixed Curriculum": {
+    "test": "Wilcoxon",
+    "statistic": 179.0,
+    "p_value": 2.5156639491541455e-06,
+    "significant": true,
+    "cohen_d": 1.113871732946529,
+    "ci_lower": 0.40031107897182694,
+    "ci_upper": 0.8957936081071771,
+    "better": true
+  },
+  "Single Agent RL": {
+    "test": "Wilcoxon",
+    "statistic": 182.0,
+    "p_value": 3.006746544187422e-06,
+    "significant": true,
+    "cohen_d": 1.0389192818724124,
+    "ci_lower": 0.3765018008244322,
+    "ci_upper": 0.905163137906661,
+    "better": true
+  },
+  "Adaptive Difficulty": {
+    "test": "Wilcoxon",
+    "statistic": 130.0,
+    "p_value": 9.745764195656648e-08,
+    "significant": true,
+    "cohen_d": 1.2197361953499066,
+    "ci_lower": 0.4600645181544669,
+    "ci_upper": 0.9588440830801435,
+    "better": true
+  }
+}

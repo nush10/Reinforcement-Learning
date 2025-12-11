@@ -1,0 +1,9 @@
+{
+  "mean_reward": 0.23153052861783427,
+  "std_reward": 0.13896180628344287,
+  "mean_performance": 0.18917719710469208,
+  "std_performance": 0.053139985657726825,
+  "mean_length": 1.32,
+  "mean_improvement": -0.009333261124374558,
+  "std_improvement": 0.017265977601444406
+}
